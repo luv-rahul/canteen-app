@@ -3,6 +3,8 @@
 A full-stack MERN + TypeScript canteen ordering system for schools. Students can view snacks, place orders, and track their spending.
 
 ---
+![alt text](image.png)
+![alt text](image-1.png)
 
 ## 🛠️ Tech Stack
 
